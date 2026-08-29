@@ -90,3 +90,4 @@ O funcionário, logado como administrador, poderá realizar as mesmas operaçõe
 
 # Requisitos técnicos
 
+O sistema será desenvolvido em ambiente Docker, utilizando PHP para o Back-end e MySql para o banco de dados. No Front-end, será utilizado o Tailwind.
