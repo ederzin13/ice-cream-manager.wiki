@@ -10,5 +10,5 @@
 
 [vitoredu2230](https://github.com/vitoredu2230)<br>
 <br>
-<img src="https://avatars.githubusercontent.com/u/138078330?v=4&size=64" width="200" height="200">
+![vitoredu2230](https://avatars.githubusercontent.com/u/138078330?v=4&size=64)
 
