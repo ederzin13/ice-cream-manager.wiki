@@ -10,5 +10,5 @@
 
 [vitoredu2230](https://github.com/vitoredu2230)<br>
 <br>
-![vitoredu2230](https://avatars.githubusercontent.com/u/138078330?v=4)
+![vitoredu2230](https://avatars.githubusercontent.com/u/138078330?v=6)
 
