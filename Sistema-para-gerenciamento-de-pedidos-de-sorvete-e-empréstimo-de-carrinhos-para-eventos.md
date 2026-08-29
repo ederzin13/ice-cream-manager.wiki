@@ -87,3 +87,6 @@ O funcionário, logado como administrador, poderá realizar as mesmas operaçõe
 
 - **RNF08 -  Mensagens de feedback:** O sistema deve mostrar mensagens (confirmação, falta de dados, edição) para ações executadas pelo usuário durante a criação de pedidos. O mesmo vale para as ações do administrador.
 - **RNF09 - Interface em português:** Todo o texto do sistema deve estar escrito em português do Brasil.
+
+# Requisitos técnicos
+
