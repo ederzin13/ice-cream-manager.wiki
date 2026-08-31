@@ -62,8 +62,6 @@ O funcionário, logado como administrador, poderá realizar as mesmas operaçõe
 
 # Requisitos não funcionais
 
- Segurança, compatibilidade, confiabilidade e disponibilidade, usabilidade…
-
 ### 1. Compatibilidade
 
 - **RNF01** **- Sistema WebApp:** O sistema deve ser acessível através de uma página web responsiva (Desktop e Mobile).
