@@ -13,7 +13,7 @@ Nessa sorveteria, não existe um fluxo para gestão desses pedidos. Como são po
 - Falta de documentação dos pedidos;
 - Falta de clareza quanto a disponibilidade de carrinhos de sorvete para empréstimo;
 - Falhas de comunicação entre funcionários e com os clientes;
-- Perdas ou trocas erroneas de dados durante a separação dos pedidos;
+- Perdas ou trocas errôneas de dados durante a separação dos pedidos;
 
 O desenvolvimento de um sistema para a gestão do fluxo desses pedidos pode ser de grande ajuda para otimizar as atividades da sorveteria durante as temporadas, garantindo acesso às informações relevantes para cada pedido.
 
