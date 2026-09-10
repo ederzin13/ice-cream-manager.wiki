@@ -4,3 +4,4 @@
 
 ## Entregas
 * [Entrega 1 - Requisitos](1) 
+* [Entrega 2 - Diagramas de atividades](2)
